@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Welcome to My E-Commerce Store</h1>
+
+    <h2>Our Products</h2>
+
+    <h2>Cart: <span id="cart-count">0</span></h2>
+
+    <h3>Total Price: ₹<span id="total-price">0</span></h3>
+
+    <!-- Products -->
+    <div class="products" id="products">
+        Loading products...
+    </div>
+
+    <!-- Checkout Section -->
+    <h2>Checkout</h2>
+
+    <div class="checkout">
+
+        <input type="text"
+               id="customer-name"
+               placeholder="Enter Your Name">
+
+        <br><br>
+
+        <textarea id="address"
+                  placeholder="Enter Delivery Address"></textarea>
+
+        <br><br>
+
+        <input type="text"
+               id="phone"
+               placeholder="Enter Phone Number">
+
+        <br><br>
+
+        <button onclick="placeOrder()">
+            Place Order
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
